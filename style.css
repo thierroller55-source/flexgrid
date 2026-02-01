@@ -1,0 +1,165 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+         body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #1a1d2e;
+            color: white;
+            padding: 40px 20px;
+        }
+
+          .principal {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+         .extensionns-0{
+             display: flex;
+             justify-content: space-between;
+             align-items: center;
+             padding: 20px;
+             background: #1a1f3a;
+             border-radius: 10px;
+             margin-bottom: 30px;
+        }
+
+           .header h1 {
+            font-size: 2em;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        
+        }
+
+         .extensions-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+         .extension-card {
+            flex: 1 1 calc(33.333% - 20px);
+            min-width: 300px;
+            background: #252a3e;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+           .extension-card:hover {
+            transform: translateY(-5px);
+            border-color: #4a5568;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Header de la carte */
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+            .extension-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            flex-shrink: 0;
+        }
+        
+         .card-info {
+            flex: 1;
+        }
+
+           .card-info h3 {
+            font-size: 1.1em;
+            margin-bottom: 5px;
+            color: white;
+        }
+
+         .card-info p {
+            font-size: 0.85em;
+            color: #8b92b0;
+            line-height: 1.4;
+        }
+
+          .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 10px;
+            border-top: 1px solid #3a3f52;
+        }
+
+         .btn-remove {
+            background: #2d3548;
+            color: #8b92b0;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: all 0.3s;
+        }
+        
+         .btn-remove:hover {
+            background: #3d4558;
+            color: white;
+        }
+
+         .toggle {
+            width: 50px;
+            height: 26px;
+            background: #ff6b6b;
+            border-radius: 20px;
+            position: relative;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+         .toggle.active {
+            background: #4caf50;
+        }
+
+          .toggle::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: white;
+            border-radius: 50%;
+            top: 3px;
+            left: 3px;
+            transition: transform 0.3s;
+        }
+
+         .toggle.active::after {
+            transform: translateX(24px);
+        }
+
+        .icon-green { background: #4caf50; }
+        .icon-blue { background: #2196f3; }
+        .icon-purple { background: #9c27b0; }
+        .icon-orange { background: #ff9800; }
+        .icon-teal { background: #009688; }
+        .icon-pink { background: #e91e63; }
+        .icon-indigo { background: #3f51b5; }
+        .icon-cyan { background: #00bcd4; }
+        .icon-red { background: #f44336; }
+        .icon-lime { background: #cddc39; }
+        .icon-amber { background: #ffc107; }
+        .icon-deeporange { background: #ff5722; }
+
+
